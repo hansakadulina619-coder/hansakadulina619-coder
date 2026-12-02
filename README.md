@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hansakadulina619-coder&label=Profile%20views&color=0e75b6&style=flat" alt="hansakadulina619-coder" /> </p>
 
-- 🔭 I’m currently working on **IT Support Technician at Ninehearts Group**
+- 🔭 I’m worked as  **IT Support Technician at Ninehearts Group**
 
 - 🌱 I’m currently learning **Higher National Diploma in Information Technology (HNDIT) at SLIATE**
 
