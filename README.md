@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Dulina Hansaka</h1>
 
 <h3 align="center">
-  IT Support & Administration • Networking • Cloud Technologies
+  IT Support & Administration | Networking | Cloud Technologies
 </h3>
 
 <p align="center">
@@ -10,94 +10,107 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dulinahansaka/">
-    <img src="https://img.shields.io/badge/LinkedIn-527DA5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:hansakadulina619@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-B76E79?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <img src="https://komarev.com/ghpvc/?username=hansakadulina619-coder&label=Profile%20Views&color=608B82&style=flat-square" alt="Profile Views"/>
+  <a href="https://github.com/hansakadulina619-coder">
+    <img src="https://img.shields.io/badge/GitHub-242938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hansakadulina619-coder&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/hansakadulina619-coder?style=flat-square&color=0891B2&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/badge/Sri%20Lanka-059669?style=flat-square" alt="Sri Lanka"/>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 Pursuing **HNDIT (Part-Time)** at **SLIATE, Sri Lanka**.
-- 💼 Former **IT Support Technician** at **Ninehearts Group** with six months of hands-on experience.
+- 💼 Former **IT Support Technician at Ninehearts Group** with six months of hands-on experience.
 - 🖥️ Experienced in **Technical Troubleshooting, End-User Support & Basic Systems Administration**.
-- 🌱 Exploring **Networking, Cloud Technologies & IT Security**.
-- 🤖 Interested in **Generative AI, Productivity & Emerging Technologies**.
-- 🎨 Passionate about **Digital Marketing, Photography & Content Creation**.
+- 🌱 Currently exploring **Networking, Cloud Computing & IT Security**.
+- 🤖 Interested in **Artificial Intelligence & Productivity Tools**.
+- 📸 Passionate about **Photography, Digital Marketing & Content Creation**.
 - 🎯 Open to **Trainee and Junior IT opportunities**.
-- 📫 Reach me at [hansakadulina619@gmail.com](mailto:hansakadulina619@gmail.com).
+- 📬 Reach me at **[hansakadulina619@gmail.com](mailto:hansakadulina619@gmail.com)**.
 
 ---
 
-### 🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-#### Operating Systems & Web Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=windows,linux,html,css&theme=dark&perline=8" alt="Windows, Linux, HTML5, CSS3"/>
-</p>
-
-#### Creative & AI Tools
+### 💻 Operating Systems
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="42" height="42" alt="Canva"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" width="42" height="42" alt="Adobe Lightroom"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/capcut/8494A7" width="42" height="42" alt="CapCut"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/openai/74AA9C" width="42" height="42" alt="ChatGPT"/>
+  <img src="https://skillicons.dev/icons?i=windows,linux&theme=dark" alt="Windows and Linux"/>
 </p>
 
----
+### 🌐 Web Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML5 and CSS3"/>
+</p>
+
+### 🎨 Creative & AI Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Canva-00B8C9?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+  <img src="https://img.shields.io/badge/Lightroom-006BBD?style=for-the-badge&logo=adobelightroom&logoColor=white" alt="Lightroom"/>
+  <img src="https://img.shields.io/badge/CapCut-242938?style=for-the-badge&logo=capcut&logoColor=white" alt="CapCut"/>
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+</p>
 
 ### 🚀 Areas of Interest
 
 <p align="left">
-  <img src="https://img.shields.io/badge/IT%20Support-527DA5?style=flat-square&logo=helpdesk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Networking-608B82?style=flat-square&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloud%20Computing-6589AB?style=flat-square&logo=icloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IT%20Security-8979A8?style=flat-square&logo=letsencrypt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-528A7B?style=flat-square&logo=googlegemini&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IT%20Support-3B82F6?style=for-the-badge&logo=teamviewer&logoColor=white" alt="IT Support"/>
+  <img src="https://img.shields.io/badge/Networking-0891B2?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking"/>
+  <img src="https://img.shields.io/badge/Cloud%20Computing-6366F1?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud Computing"/>
+  <img src="https://img.shields.io/badge/IT%20Security-059669?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="IT Security"/>
+  <img src="https://img.shields.io/badge/Generative%20AI-9333EA?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI"/>
 </p>
 
 ---
 
-### 📊 GitHub Overview
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hansakadulina619-coder&show_icons=true&hide_border=true&bg_color=00000000&title_color=729CC2&icon_color=76A99A&text_color=8494A7&hide_rank=true" alt="GitHub Statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansakadulina619-coder&layout=compact&hide_border=true&bg_color=00000000&title_color=729CC2&text_color=8494A7&langs_count=6" alt="Most Used Languages"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hansakadulina619-coder&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&hide_rank=true" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansakadulina619-coder&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=hansakadulina619-coder&bg_color=1A1B27&color=70A5FD&line=9ECE6A&point=BB9AF7&area=true&area_color=7AA2F7&hide_border=true&radius=12&custom_title=Contribution%20Activity" alt="Contribution Activity"/>
 </p>
 
 ---
 
-### 🤝 Connect With Me
+## 🤝 Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/dulinahansaka/">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn"/>
+    <img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="mailto:hansakadulina619@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Gmail"/>
+    <img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Gmail"/>
   </a>
   &nbsp;
   <a href="https://github.com/hansakadulina619-coder">
-    <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/>
+    <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/>
   </a>
 </p>
 
-<br>
+---
 
 <p align="center">
-  <i>"Stay curious, embrace change, and never stop learning."</i>
+  <i>“Stay curious, embrace change, and never stop learning.”</i>
 </p>
 
 <p align="center">
-  <sub>Learn &nbsp; • &nbsp; Adapt &nbsp; • &nbsp; Grow</sub>
+  <strong>Learn &nbsp; • &nbsp; Adapt &nbsp; • &nbsp; Grow</strong>
 </p>
