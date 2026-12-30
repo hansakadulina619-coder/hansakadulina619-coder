@@ -74,13 +74,11 @@
   <img src="https://img.shields.io/badge/Generative%20AI-9333EA?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Generative AI"/>
 </p>
 
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hansakadulina619-coder&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&hide_rank=true" alt="GitHub Statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansakadulina619-coder&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Most Used Languages"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hansakadulina619-coder&theme=tokyonight" alt="GitHub Statistics"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hansakadulina619-coder&theme=tokyonight" alt="Top Languages by Repository"/>
 </p>
 
 <p align="center">
